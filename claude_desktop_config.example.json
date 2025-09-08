@@ -1,13 +1,12 @@
 {
   "mcpServers": {
     "iplocate": {
-      "command": "npx",
+      "command": "node",
       "args": [
-        "-y",
-        "@iplocate/mcp-server"
+        "/Users/kunwa/Library/CloudStorage/OneDrive-Personal/UNI/SEM 2 2025/METR4912/mcp-server-iplocate/dist/index.js"
       ],
       "env": {
-        "IPLOCATE_API_KEY": ""
+        "IPLOCATE_API_KEY": "972e743b770c18c3bca7b4bcd4bf8e34"
       }
     }
   }
